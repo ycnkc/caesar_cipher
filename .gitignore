@@ -1,0 +1,16 @@
+v1_baseline
+v2_multithreaded
+v3_mmap
+v4_final
+caesar_engine
+v4_final_prof
+
+gmon.out
+gprof_output.txt
+*.o
+
+.vscode/
+.idea/
+.DS_Store
+
+/tests
